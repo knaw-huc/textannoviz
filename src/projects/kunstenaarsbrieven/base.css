@@ -191,6 +191,10 @@
   content: "]";
 }
 
+.highlight-bold {
+  font-weight: bold;
+}
+
 .segmented-line:has(.highlight-caption) {
   margin-bottom: 1.5rem;
 }
