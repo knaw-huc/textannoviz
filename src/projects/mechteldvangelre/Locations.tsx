@@ -187,7 +187,7 @@ function SourceLinks(props: { links: string[]; label: string }) {
           )} (opens in new tab)`}
           key={link}
         >
-          <HelpIcon />
+          <HelpIcon title={link} />
         </Link>
       ))}
     </div>
