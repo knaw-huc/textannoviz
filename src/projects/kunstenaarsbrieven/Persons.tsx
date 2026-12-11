@@ -18,7 +18,7 @@ import {
   useProjectStore,
   useTranslate,
 } from "../../stores/project";
-import { Button } from "react-aria-components";
+import { Button, Link } from "react-aria-components";
 
 type PersonsProps = {
   personsUrl: string;
@@ -193,13 +193,15 @@ export function Persons(props: PersonsProps) {
                         // Some links are nothing but empty strings
                         .filter((src) => src.trim())
                         .map((src, index) => (
-                          <Button
+                          <Link
                             className="flex items-center"
-                            onPress={() => window.open(src, "_blank")}
+                            href={src}
+                            target="_blank"
+                            rel="noopener noreferrer"
                             key={index}
                           >
-                            <HelpIcon />
-                          </Button>
+                            <HelpIcon title={src} />
+                          </Link>
                         ))
                     : null}
 
