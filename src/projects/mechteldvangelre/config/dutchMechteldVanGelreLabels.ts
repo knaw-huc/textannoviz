@@ -113,14 +113,15 @@ export const dutchMechteldVanGelreLabels = Object.assign({}, dutchLabels, {
 
   locations: "Locaties",
   organisations: "Organisaties",
+  QUICK_SEARCH_PLACEHOLDER: "Trefwoord / briefnummer(s)",
 
   //Help labels
   SEARCH_IN_HELP:
-    "Gebruik deze knop om uw zoekopdracht te beperken tot specifieke delen van de editie: de originele teksten, vertalingen of redactionele aantekeningen in de brieven of de inleidende teksten.",
+    "Gebruik deze knop om uw zoekopdracht te beperken tot specifieke delen van de editie: de originele teksten, samenvattingen of redactionele aantekeningen in de brieven of de inleidende teksten.",
   LANG_MENU_HELP:
-    "Schakel tussen Nederlands en Engels. Dit geldt zowel voor de interface als voor de inhoud van de editie.",
+    "Schakel tussen Nederlands en Engels. Dit geldt alleen voor de interface.",
   VIEW_HELP:
-    "Gebruik de weergaveopties rechtsonder in het venster om elementen zoals transcriptie, vertaling, metadata of facsimile weer te geven of te verbergen. Verborgen elementen worden grijs weergegeven.",
+    "Gebruik de weergaveopties rechtsonder in het venster om elementen zoals transcriptie, samenvatting, metadata of facsimile weer te geven of te verbergen.",
   TYPE_HELP:
     "Filter op de belangrijkste inhoudstypen in de editie: brieven en inleidende teksten.",
   DATE_HELP:
@@ -138,11 +139,19 @@ export const dutchMechteldVanGelreLabels = Object.assign({}, dutchLabels, {
   SORT_BY_HELP:
     "Sorteer de lijst met documenten op briefnummer of datum in oplopende of aflopende volgorde. U kunt ook sorteren op (door het systeem bepaalde) relevantie. De relevantie wordt onder andere bepaald op basis van het aantal treffers in het document.",
   FULL_TEXT_SEARCH_HELP:
-    "Voer een of meer trefwoorden in om de inhoud van de editie te doorzoeken. De resultaten bevatten treffers uit de originele tekst, vertaling en redactionele aantekeningen. Raadpleeg de volledige helptekst voor informatie over het combineren van zoektermen, het gebruik van jokertekens, enz.",
+    "Voer een of meer trefwoorden in om de inhoud van de editie te doorzoeken. De resultaten bevatten treffers uit de originele tekst, samenvatting en redactionele aantekeningen. Raadpleeg de volledige helptekst voor informatie over het combineren van zoektermen, het gebruik van jokertekens, enz.",
   SHOW_CONTEXT_HELP:
     "Hiermee kunt u de lengte van het tekstfragment rond de treffers in de zoekresultaten instellen, zodat u de relevantie kunt beoordelen voordat u een document opent.",
   FILTER_FACETS_HELP:
     "Gebruik facetten (bijv. personen, locatie) om uw resultaten te verfijnen. Meerdere facetten en waarden kunnen worden gecombineerd.",
   SEARCH_HISTORY_HELP:
     "Toont de laatste tien zoekopdrachten uitgevoerd in deze browser. Een klik op een zoekopdracht voert hem opnieuw uit. Het is ook mogelijk een zoekopdracht uit de geschiedenis te verwijderen.",
+  SENDER_HELP:
+    "Filter op de persoon die de brief heeft geschreven. Als u een naam selecteert, worden alleen de brieven weergegeven die door die persoon zijn verzonden.",
+  RECIPIENT_HELP:
+    "Filter op de persoon of personen aan wie een brief is geadresseerd. Gebruik het zoekveld bovenaan het facet om een specifieke persoon op naam te zoeken. Als u een naam selecteert, worden alleen de brieven weergegeven die aan die persoon zijn geadresseerd. U kunt meerdere namen tegelijk selecteren; dan worden brieven weergegeven die aan één van de geselecteerde personen zijn geadresseerd. Schakel een naam uit om deze uit uw selectie te verwijderen.",
+  INSTITUTION_HELP:
+    "Filter op de instellingen die de originele documenten bewaren.",
+  QUICK_SEARCH_HELP:
+    "Zoek op briefnummer of trefwoord. Voer een nummer in (bijv. 1 of 001) om direct naar die brief te gaan. Voer een woord of woordgroep in om in alle documenten van de editie te zoeken en de treffers te bekijken.",
 });
