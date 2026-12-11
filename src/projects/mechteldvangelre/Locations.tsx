@@ -78,6 +78,9 @@ export function Locations() {
               locationRefs.current[loc.id] = el;
             }}
           >
+            <span className="mb-0.5 block text-xs font-semibold uppercase tracking-wide text-neutral-600">
+              {translateProject(loc["tei:type"])}
+            </span>
             <LocationCardBody loc={loc} />
           </div>
         ))}

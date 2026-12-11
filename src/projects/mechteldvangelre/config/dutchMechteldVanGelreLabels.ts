@@ -114,6 +114,11 @@ export const dutchMechteldVanGelreLabels = Object.assign({}, dutchLabels, {
   locations: "Locaties",
   organisations: "Organisaties",
   QUICK_SEARCH_PLACEHOLDER: "Trefwoord / briefnummer(s)",
+  territory: "Territorium",
+  subterritory: "Subterritorium",
+  river: "Rivier",
+  settlement: "Plaats",
+  building: "Gebouw",
 
   //Help labels
   SEARCH_IN_HELP:
