@@ -26,6 +26,7 @@ import { Any } from "../../../utils/Any";
 import { Locations } from "../Locations";
 import { buildNavLink } from "../utils/buildNavLink";
 import { Organisations } from "../Organisations";
+import { ASC, DESC } from "../../../model/Search";
 
 export const mechteldvangelreConfig: ProjectConfig = mergeWith(
   {},
@@ -137,6 +138,10 @@ export const mechteldvangelreConfig: ProjectConfig = mergeWith(
       "letterRegestText",
       "letterNotesText",
       "introText",
+    ],
+    searchSorting: [
+      { name: "Briefnummer (oplopend)", value: `file-${ASC}` },
+      { name: "Briefnummer (aflopend)", value: `file-${DESC}` },
     ],
     allPossibleTextPanels: [
       "text",
