@@ -1,3 +1,4 @@
+import { useTranslateProject } from "../../../stores/project.ts";
 import {
   Person,
   PersonTeiRef,
@@ -49,11 +50,19 @@ const PersonEntity = (props: { persons: Person[] }) => {
 };
 
 const LocationEntity = (props: { location: MechteldLocation }) => {
+  const translateProject = useTranslateProject();
   const name = toLocationName(props.location);
   if (!name) {
     return null;
   }
-  return <p className="font-bold">{name}</p>;
+  return (
+    <>
+      <p className="block text-xs font-semibold uppercase tracking-wide text-neutral-600">
+        {translateProject(props.location["tei:type"])}
+      </p>
+      <p className="font-bold">{name}</p>
+    </>
+  );
 };
 
 function toLocationName(loc: MechteldLocation): string | undefined {
