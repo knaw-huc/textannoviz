@@ -123,6 +123,8 @@ export const englishMondrianLabels = Object.assign({}, englishLabels, {
   P2: "",
   SCROLL_TO_LETTERS: "Explore the papers",
 
+  QUICK_SEARCH_PLACEHOLDER: "Keyword / letter number(s)",
+
   //Help labels
   RECIPIENT_HELP:
     "Filter by the person(s) to whom a letter was addressed. Use the search field at the top of the facet to find a specific recipient by name. Selecting a name will show only the letters addressed to that person. You can select multiple names at once; this will return letters addressed to any of the selected recipients. Uncheck a name to remove it from your selection.",
