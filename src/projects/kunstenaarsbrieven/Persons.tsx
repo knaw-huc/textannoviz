@@ -71,7 +71,7 @@ export function Persons(props: PersonsProps) {
   function searchPerson(per: Person) {
     const query: Partial<SearchQuery> = {
       terms: {
-        persons: [per.sortLabel],
+        personIds: [per.id],
       },
     };
 
